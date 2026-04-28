@@ -122,4 +122,4 @@ This project is open source and available under the MIT License.
 
 ## Author
 
-Created for JKUAT Karen Campus database modeling project.
+Vincent Kimutai Rono
